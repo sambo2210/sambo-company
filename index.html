@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" 
+	content="width=device-width,
+	initial-scale=1.0">
+	<title>Order from Sambo Company</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 	<!-- Header -->
+ 	<header>
+ 		<div class="logo">SamboCompany</div>
+ 		<nav>
+ 			<a href="#products">Products</a>
+ 			<a href="#cart">Cart(<span id="cartcount">0</span></a>
+ 			<a href="#Order">Order</a>
+ 			<a href="#contact">Contact</a>
+ 		</nav>
+ 	</header>
+
+<!-- Hero Section -->
+ 	<section class="Hero">
+ 		<h1>Welcome to Sambo Company</h1>
+ 		<p>Your trusted partner for quality products</p>
+ 		<a href="#Order" class="btn">Make an order</a>
+ 	</section>
+
+ 	<!-- Product -->
+ 	<section id="products">
+ 		<h2>Our products</h2>
+ 		<div class="products-list">
+ 			<div class="product-card">
+ 				<img src="java2.jpg">
+ 				<h3>Product One</h3>
+ 				<p>$20</p>
+ 				<button class="btn addtocard" data-name="Product One" data-price="20">Add to Cart</button>
+ 			</div>
+ 			<div class="product-card">
+ 				<img src="java3.jpg">
+ 				<h3>Product Two</h3>
+ 				<p>$35</p>
+ 				<button class="btn addtocard" data-name="Product Two" data-price="35">Add to Cart</button>
+ 			</div>
+ 			<div class="product-card">
+ 				<img src="java1.jpg">
+ 				<h3>Product Three</h3>
+ 				<p>$50</p>
+ 				<button class="btn addtocard" data-name="Product Three" data-price="50">Add to cart</button>
+ 			</div>
+ 		</div>
+ 	</section>
+
+ 	<!-- Cart Section -->
+ 	<section id="Cart">
+ 		<h2>Your Cart</h2>
+ 		<table id="cartTable">
+ 			<thead>
+ 				<tr>
+ 					<th>Product</th>
+ 					<th>Price</th>
+ 					<th>Qty</th>
+ 					<th>Total</th>
+ 					<th>Action</th>
+ 				</tr>
+ 			</thead>
+ 			<tbody></tbody>
+ 		</table>
+ 		<h3 id="cartTotal">Total:$0</h3>
+ 	</section>
+
+ 	<!-- Order Form -->
+ 	<section id="order">
+ 		<h2>Place Your Order</h2>
+ 		<form id="orderForm" action="https://formspree.io/f/xqaljvay" method="post">
+ 			<input type="text" id="name" placeholder="Your Name">
+ 			<input type="email" id="email" placeholder="Your Email">
+ 			<select id="Product">
+ 				<option value="">Select Product</option>
+ 				<option value="Product One">Product One</option>
+ 				<option value="Product Two">Product Two</option>
+ 				<option value="Product Three">Product Three</option>
+ 			</select>
+ 			<input type="number" id="quality" placeholder="Quality" min="1" required>
+ 			<textarea id="address" placeholder="Delivery Address" required>
+ 			</textarea>
+ 			<button type="submit" class="btn">Submit Order</button>
+ 		</form>
+ 		<p id="confirmationMessage" class="hidden">Your order has been 
+ 		submitted successfully!</p>
+ 	</section>
+
+ 	<!-- footer -->
+ 	<footer id="contact">
+ 		<p>contact me:
+ 		samboabdulrahman66@gmail.com | +2348030647715</p>
+ 		<p>&copy; 2025 Sambo Company Limited. All
+ 		rights reserved.</p>
+ 	</footer>
+ 	<script src="script.js"></script>
+</body>
+</html>
